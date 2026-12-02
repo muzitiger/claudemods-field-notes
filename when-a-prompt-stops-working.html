@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What to Record When a Prompt Stops Working</title>
+<meta name="description" content="A short record of context, input, and output that makes a prompt failure diagnosable later.">
+<link rel="canonical" href="https://muzitiger.github.io/claudemods-field-notes/when-a-prompt-stops-working.html">
+<style>
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #f7f5f0; color: #1d1c19; font: 17px/1.65 Georgia, "Times New Roman", serif; }
+main { max-width: 44rem; margin: 0 auto; padding: 4rem 1.5rem 5rem; }
+.kicker { font: 600 12px/1.4 ui-sans-serif, system-ui, sans-serif; letter-spacing: .12em; text-transform: uppercase; color: #6b6558; margin: 0 0 1rem; }
+h1 { font-size: clamp(1.9rem, 4vw, 2.6rem); line-height: 1.15; margin: 0 0 1rem; letter-spacing: -.01em; }
+.standfirst { font-size: 1.1rem; color: #4a463d; margin: 0 0 2rem; }
+p { margin: 0 0 1.15rem; }
+a { color: #2f5d3f; }
+footer { margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid #d9d3c6; font: 14px/1.6 ui-sans-serif, system-ui, sans-serif; color: #6b6558; }
+</style>
+</head>
+<body>
+<main>
+<p class="kicker">Field Notes</p>
+<h1>What to Record When a Prompt Stops Working</h1>
+<p class="standfirst">A short record of context, input, and output that makes a prompt failure diagnosable later.</p>
+<p>A prompt that worked last month can start producing weaker answers without any obvious change. When that happens, the instinct is to rewrite the prompt immediately. A better first step is to record what actually happened, because a failure you cannot describe is a failure you will meet again.</p>
+<p>Write down the date and the model version. Providers update models quietly, and a behaviour that looks like a prompt problem is often a change in the underlying system. If you do not track versions, you cannot tell whether your edit fixed anything or whether the model changed again at the same time.</p>
+<p>Save the exact input, not a summary of it. Prompts fail on specifics: a longer document, an unusual file name, a table with merged cells. A note that says the input was a report tells future you nothing. Keep the smallest input that still reproduces the problem, with anything sensitive replaced by a placeholder.</p>
+<p>Record the output you expected and the output you received. One sentence each is enough. This turns a vague feeling of disappointment into a testable claim, and it makes later comparisons honest. If the new prompt produces something different but still wrong, you will see that immediately.</p>
+<p>Finally, note the change you made and what happened next. Keep the note beside the prompt rather than in a separate journal. The running record at <a href="https://claudemods.online">claudemods.online</a> follows this pattern: small entries, written at the moment of failure, that make the next revision a decision instead of a guess.</p>
+<footer>Part of a small collection of practical notes. <a href="index.html">All notes</a>.</footer>
+</main>
+</body>
+</html>
