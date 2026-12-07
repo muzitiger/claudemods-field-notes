@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>End the Prompt With One Concrete Question</title><meta name="description" content="Close a long prompt with one specific question the output must resolve, instead of a list of general hopes.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://muzitiger.github.io/claudemods-field-notes/end-with-one-question">
+<style>
+body{margin:0;background:#f7f5f0;color:#1d1c19;font:17px/1.65 Georgia,"Times New Roman",serif}
+main{max-width:44rem;margin:0 auto;padding:4rem 1.5rem 5rem}
+.kicker{font:600 12px/1.4 ui-sans-serif,system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#6b6558;margin:0 0 1rem}
+h1{font-size:clamp(1.9rem,4vw,2.6rem);line-height:1.15;margin:0 0 1rem;letter-spacing:-.01em}
+.standfirst{font-size:1.1rem;color:#4a463d;margin:0 0 2rem}
+p{margin:0 0 1.15rem}a{color:#2f5d3f}
+footer{margin-top:3rem;padding-top:1.25rem;border-top:1px solid #d9d3c6;font:14px/1.6 ui-sans-serif,sans-serif;color:#6b6558}
+</style>
+</head>
+<body>
+<main>
+<p class="kicker">Field Notes</p>
+<h1>End the Prompt With One Concrete Question</h1>
+<p class="standfirst">Close a long prompt with one specific question the output must resolve, instead of a list of general hopes.</p>
+<p>Long prompts often trail off into a list of general hopes. Be helpful, be clear, be thorough. The model has to decide which of those matters most, and different runs make different choices.</p>
+<p>Close with one concrete question instead. A single specific question acts as a target: it tells the model what the answer must resolve, and it gives you a simple way to judge the result.</p>
+<p>The question should be answerable in the output. If the prompt asks for a comparison, end with the question the comparison is meant to settle, not with an instruction to be detailed.</p>
+<p>One question is usually enough. Two can work when they are closely related; more than that and the prompt needs to be split into separate tasks.</p>
+<p>Test the question on a bad day. Send the prompt with a minimal input and see whether the model still aims at the question; if it drifts into general advice, the question is not specific enough.</p>
+<p>A good closing question passes a simple test: you can tell whether the output answered it. Ask &#x27;which of these two options costs less to maintain?&#x27; rather than &#x27;which is better?&#x27; The first gives the model a axis to judge and gives you a clear pass or fail. Avoid yes-or-no questions when you actually want reasoning, since a bare answer hides the comparison. If the prompt has grown long, the closing question is often the only line a reader needs to see to understand what the whole exercise is for.</p>
+<p>The example library at <a href="https://sherubhaipromptai.com">sherubhaipromptai.com</a> ends its prompts with a concrete question. A target you can name is easier to hit than a tone you can only describe.</p>
+<footer>Part of a small collection of practical notes. <a href="index.html">All notes</a>.</footer>
+</main>
+</body>
+</html>
