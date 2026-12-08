@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ask the Model to Flag Ambiguity</title><meta name="description" content="A line asking for unresolved choices turns a confident wrong answer into a useful question.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://muzitiger.github.io/claudemods-field-notes/flag-ambiguity">
+<style>
+body{margin:0;background:#f7f5f0;color:#1d1c19;font:17px/1.65 Georgia,"Times New Roman",serif}
+main{max-width:44rem;margin:0 auto;padding:4rem 1.5rem 5rem}
+.kicker{font:600 12px/1.4 ui-sans-serif,system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#6b6558;margin:0 0 1rem}
+h1{font-size:clamp(1.9rem,4vw,2.6rem);line-height:1.15;margin:0 0 1rem;letter-spacing:-.01em}
+.standfirst{font-size:1.1rem;color:#4a463d;margin:0 0 2rem}
+p{margin:0 0 1.15rem}a{color:#2f5d3f}
+footer{margin-top:3rem;padding-top:1.25rem;border-top:1px solid #d9d3c6;font:14px/1.6 ui-sans-serif,sans-serif;color:#6b6558}
+</style>
+</head>
+<body>
+<main>
+<p class="kicker">Field Notes</p>
+<h1>Ask the Model to Flag Ambiguity</h1>
+<p class="standfirst">A line asking for unresolved choices turns a confident wrong answer into a useful question.</p>
+<p>When a request has more than one reasonable reading, a model usually picks one and answers without saying so. The result is confident and may be wrong, because the choice was never yours to make consciously.</p>
+<p>Add one line asking the model to name any ambiguity before it answers. If a term could mean two things, or a constraint conflicts with another, the model should say which reading it is using and why. This costs a few lines and saves a wrong answer.</p>
+<p>The flagged ambiguity is often the most valuable part of the response. It shows you where your own request was unclear, and it tells you what to specify in the next version of the prompt.</p>
+<p>Be explicit that flagging should not stop the work. Ask for the answer under the stated reading, with the assumption visible at the top. That way you get both a usable result and a chance to correct the interpretation.</p>
+<p>Do not ask for every tiny uncertainty. Limit the request to choices that would materially change the answer. A model that flags every word becomes as unhelpful as one that flags nothing.</p>
+<p>Put the ambiguity line before the task, not after it. A model that reads the request first may already have committed to an interpretation, and asking at the end produces a token acknowledgement rather than a real check. The line works best as an instruction at the top: name any choice that would change the answer, state the reading you take, then proceed. That order makes the flag part of the answer rather than an afterthought.</p>
+<p>The example library at <a href="https://sherubhaipromptai.com">sherubhaipromptai.com</a> includes an ambiguity line in its reusable prompts. A question asked at the right time is cheaper than a wrong answer rewritten from scratch.</p>
+<footer>Part of a small collection of practical notes. <a href="index.html">All notes</a>.</footer>
+</main>
+</body>
+</html>
