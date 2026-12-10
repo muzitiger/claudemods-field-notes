@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Put the Context Before the Task</title><meta name="description" content="A model needs to know the situation before the instruction; leading with the request wastes the first part of the prompt.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://muzitiger.github.io/claudemods-field-notes/context-before-task">
+<style>
+body{margin:0;background:#f7f5f0;color:#1d1c19;font:17px/1.65 Georgia,"Times New Roman",serif}
+main{max-width:44rem;margin:0 auto;padding:4rem 1.5rem 5rem}
+.kicker{font:600 12px/1.4 ui-sans-serif,system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#6b6558;margin:0 0 1rem}
+h1{font-size:clamp(1.9rem,4vw,2.6rem);line-height:1.15;margin:0 0 1rem;letter-spacing:-.01em}
+.standfirst{font-size:1.1rem;color:#4a463d;margin:0 0 2rem}
+p{margin:0 0 1.15rem}a{color:#2f5d3f}
+footer{margin-top:3rem;padding-top:1.25rem;border-top:1px solid #d9d3c6;font:14px/1.6 ui-sans-serif,sans-serif;color:#6b6558}
+</style>
+</head>
+<body>
+<main>
+<p class="kicker">Field Notes</p>
+<h1>Put the Context Before the Task</h1>
+<p class="standfirst">A model needs to know the situation before the instruction; leading with the request wastes the first part of the prompt.</p>
+<p>Prompts often open with the command: write this, summarise that, compare these. The context arrives later, if at all. The model then has to interpret the instruction without knowing the situation it applies to, and it fills the gap with assumptions.</p>
+<p>Reverse the order. Give two or three sentences of context first: what this is for, who will read it, and what has already been decided. Then state the task. The same request with context at the front usually needs fewer constraints at the end, because the situation already rules some answers out.</p>
+<p>Keep the context to facts. A paragraph of background that explains why you feel the project matters is less useful than one line saying the audience is internal and the deadline is fixed. Facts narrow the answer; mood does not.</p>
+<p>If the context is long, separate it from the instruction with a clear marker or a new section. The model should be able to tell which part describes the world and which part asks for an action.</p>
+<p>Test the order by removing the context and comparing the answers. If the answers are identical, the context was not doing work and can be cut. If they differ sharply, you have found the part of the prompt that was carrying the meaning.</p>
+<p>Context also sets the level of formality. A note for yourself can be rough and short; a note for a client needs complete sentences and no shorthand. Stating who will read the answer is one line of context that replaces several style constraints at the end.</p>
+<p>The examples at <a href="https://sherubhaipromptai.com">sherubhaipromptai.com</a> lead with context and end with the request. Give the model the situation first, and the instruction has less to guess.</p>
+<footer>Part of a small collection of practical notes. <a href="index.html">All notes</a>.</footer>
+</main>
+</body>
+</html>
