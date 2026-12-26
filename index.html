@@ -2,7 +2,8 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Claudemods Field Notes</title><meta name="description" content="Short practical notes on developer tools, plugins, skills and everyday decisions.">
 <style>body{margin:0;background:#f7f5f0;color:#1d1c19;font:17px/1.65 Georgia,serif}main{max-width:44rem;margin:0 auto;padding:4rem 1.5rem}h1{font-size:2.4rem}li{border-top:1px solid #d9d3c6;padding:1.25rem 0;list-style:none}li a{color:#1d1c19;font-size:1.15rem;text-decoration:none}li span{display:block;color:#6b6558;font:14px/1.6 ui-sans-serif,sans-serif;margin-top:.35rem}</style>
-</head><body><main><h1>Claudemods Field Notes</h1><ul><li><a href="affiliate-disclosure-reading.html">Why an Affiliate Disclosure Changes How to Read a Review</a><span>A disclosure tells you which praise to discount; observable details remain useful whoever wrote them.</span></li>
+</head><body><main><h1>Claudemods Field Notes</h1><ul><li><a href="a-ratio-table-needs-a-fixed-camera.html">A Ratio Table Needs a Fixed Camera</a><span>Facial proportions are computed from a projection, so perspective is part of the input.</span></li>
+<li><a href="affiliate-disclosure-reading.html">Why an Affiliate Disclosure Changes How to Read a Review</a><span>A disclosure tells you which praise to discount; observable details remain useful whoever wrote them.</span></li>
 <li><a href="am-i-attractive-question-reframed.html">Reframing the &#x27;Am I Attractive&#x27; Question</a><span>Why a measurement-based answer is more useful than a yes or no.</span></li>
 <li><a href="ask-what-was-ignored.html">Ask the Model to List What It Ignored</a><span>A short note about what was left out often reveals more about an answer than a rewrite.</span></li>
 <li><a href="asking-better-questions-about-a-product.html">Three Questions That Clarify Any Product Page</a><span>A compact method for getting past promotional language and finding the useful facts.</span></li>
@@ -10,6 +11,7 @@
 <li><a href="automation-plugins-and-the-work-they-repeat.html">Automation Plugins and the Work They Actually Repeat</a><span>Separating extensions that remove repetitive steps from ones that merely add commands.</span></li>
 <li><a href="claim-needs-a-method.html">Why a Claim Needs a Method Behind It</a><span>A result without a described method is hard to trust, however confident the page sounds.</span></li>
 <li><a href="claude-mem-and-the-problem-of-session-memory.html">Claude-Mem and the Problem of Session Memory</a><span>What a memory extension has to solve before it is worth installing.</span></li>
+<li><a href="clothing-size-charts-are-convention-maps.html">Clothing Size Charts Are Convention Maps</a><span>What a garment table can translate and what it can never tell you about a specific brand.</span></li>
 <li><a href="context-before-task.html">Put the Context Before the Task</a><span>A model needs to know the situation before the instruction; leading with the request wastes the first part of the prompt.</span></li>
 <li><a href="context-plugins-keeping-a-session-coherent.html">Context Plugins: Keeping a Claude Code Session Coherent</a><span>How context-oriented extensions handle memory, compaction and the limits of a long session.</span></li>
 <li><a href="cropping-before-you-trace.html">Cropping Before You Trace a Portrait</a><span>A small preparation step that removes most of the cleanup from a line conversion.</span></li>
@@ -18,10 +20,12 @@
 <li><a href="each-sticker-a-job.html">Give Each Sticker in a Pack a Different Job</a><span>A pack where each design does a different job is more useful than six variations of the same idea.</span></li>
 <li><a href="end-with-one-question.html">End the Prompt With One Concrete Question</a><span>Close a long prompt with one specific question the output must resolve, instead of a list of general hopes.</span></li>
 <li><a href="erase-guide-lines-last.html">Erase the Guide Lines Last</a><span>Construction lines are useful while drawing and harmful in the finished piece; keep them until the structure is right.</span></li>
+<li><a href="eu-44-in-us-start-from-foot-length.html">EU 44 in US: Start From Foot Length</a><span>A concrete large-size conversion, and why the centimetre value should decide the order.</span></li>
 <li><a href="eu-shoe-size-40-in-us-finding-the-right-column.html">EU Shoe Size 40 in US: Finding the Right Column</a><span>Why EU 40 maps to two different US numbers, and how foot length resolves it.</span></li>
 <li><a href="eu-shoe-size-43-in-us-mens-and-womens-mapped.html">EU Shoe Size 43 in US: Men&#x27;s and Women&#x27;s Mapped</a><span>The two US equivalents of EU 43 and the checks that confirm fit.</span></li>
 <li><a href="eu-to-us-shoe-size-without-guessing.html">EU to US Shoe Size Without the Guesswork</a><span>Why the same EU number maps to two US scales and how to pick the right one.</span></li>
 <li><a href="exposure-locked.html">Lock the Exposure Across the Series</a><span>Auto exposure quietly changes the brightness between photos; fix it so the series compares the face, not the light meter.</span></li>
+<li><a href="face-shape-labels-describe-an-image.html">Face Shape Labels Describe an Image, Not a Person</a><span>Why a classification shifts with hair, angle and cropping, and how to use it anyway.</span></li>
 <li><a href="face-straight-ahead.html">Let the Subject Face Straight Ahead</a><span>A turned head changes the visible proportions of a face; fix the direction before you compare one photo to another.</span></li>
 <li><a href="fit-the-wider-foot-first.html">Fit the Wider Foot First, Then Check Length — Claudemods Field Notes</a><span>Width decides whether a shoe can be worn at all; length is the easier problem to solve.</span></li>
 <li><a href="flag-ambiguity.html">Ask the Model to Flag Ambiguity</a><span>A line asking for unresolved choices turns a confident wrong answer into a useful question.</span></li>
@@ -54,6 +58,7 @@
 <li><a href="safe-margin-for-sticker-artwork.html">Leaving a Safe Margin in Sticker Artwork</a><span>Why the visible edge of a sticker is not the same as the edge of your design file.</span></li>
 <li><a href="same-time-of-day.html">Photograph at the Same Time of Day</a><span>Daylight changes direction and colour across the day; a fixed hour makes a photo series comparable.</span></li>
 <li><a href="second-person-in-frame.html">Why a Second Person in the Frame Ruins a Reading</a><span>A second person pulls the camera back and changes auto-exposure; both effects land on the face you care about.</span></li>
+<li><a href="security-listings-start-with-permissions.html">Security Listings Should Start With Permissions</a><span>A short reading order for a category where the claims are easy and the footprint is not.</span></li>
 <li><a href="simplify-hair-into-shapes.html">Simplify Hair Into a Few Big Shapes</a><span>Hair drawn strand by strand flattens a portrait; a few large masses read as hair and keep the head&#x27;s volume.</span></li>
 <li><a href="spotting-a-real-review.html">How to Spot a Review That Describes Real Use</a><span>Signals that separate a detailed account of ownership from a short burst of praise.</span></li>
 <li><a href="sticker-size-for-the-object.html">Sizing a Sticker for the Object It Will Live On</a><span>A practical way to choose sticker dimensions from the object, the viewing distance, and the cut path.</span></li>
@@ -69,6 +74,7 @@
 <li><a href="what-a-face-rating-actually-reports.html">What a Face Rating Actually Reports</a><span>A closer look at the measurements behind a single facial score.</span></li>
 <li><a href="what-an-eye-shape-test-actually-measures.html">What an Eye Shape Test Actually Measures</a><span>Length, height, spacing and angle: the four numbers behind the label.</span></li>
 <li><a href="when-a-prompt-stops-working.html">What to Record When a Prompt Stops Working</a><span>A short record of context, input, and output that makes a prompt failure diagnosable later.</span></li>
+<li><a href="when-one-agent-becomes-several.html">When One Agent Becomes Several</a><span>Coordination adds permissions and failure modes faster than it adds capability.</span></li>
 <li><a href="why-contrast-matters-at-small-size.html">Why Contrast Matters More at Small Sticker Sizes</a><span>How to keep a design readable when it is printed smaller than you designed it.</span></li>
 <li><a href="why-half-sizes-exist.html">Why Half Sizes Exist and When They Matter</a><span>The small increments between whole sizes and how to decide if they help you.</span></li>
 <li><a href="width-letter-on-box.html">How to Read a Width Letter on a Shoe Box</a><span>The narrow/medium/wide letter is a local code, not a shared standard; the millimetre measurement is what travels.</span></li>
